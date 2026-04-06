@@ -1,0 +1,8 @@
+.env
+*.txt
+__pycache__/
+*.pyc
+.DS_Store
+~/.ebay-tracker/
+secrets/
+*.json
